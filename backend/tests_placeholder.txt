@@ -1,0 +1,1 @@
+Tests are under each app's tests.py. Run: python manage.py test\n

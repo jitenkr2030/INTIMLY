@@ -1,0 +1,1 @@
+{"expo":{"name":"INTIMLY","slug":"intimly","scheme":"intimly","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"dark","plugins":["expo-router"],"ios":{"supportsTablet":true},"android":{"package":"life.intimly.app"}}}
